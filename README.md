@@ -12,7 +12,7 @@
 
 **開發方式（AI 協作聲明）**：本專案以「與 AI 結對開發」完成：問題定義、架構設計、電控接線與實機驗證由我負責，程式碼由我與 AI（Claude Code）協作產出；每個模組做什麼、為什麼選這個方案、哪裡會失效，由我判斷並負責。`PROGRESS.md`／`FINDINGS.md`／`ERROR.md` 為開發期間的真實工作紀錄（公開版改動見文末）。
 
-**相關專案**：[科展・電腦視覺計分](https://github.com/0908869905/scoring-analyzer) ・ [影像標註平台](https://github.com/0908869905/frc-train-review) ・ [偵察 App](https://github.com/0908869905/frc-scouting-pass) ・ [偵察掃描與 OPR](https://github.com/0908869905/frc-scout-scanner) ・ [報帳系統](https://github.com/0908869905/frc-expense-money) ・ [台灣手語影音辭典](https://github.com/0908869905/tsl-sign-dictionary) ・ [園遊會點餐系統](https://github.com/0908869905/ordering-system) ・ [練習場自動計分裝置](https://github.com/0908869905/frc-practice-scorer)
+**相關專案**：[科展・電腦視覺計分](https://github.com/RickLee67/scoring-analyzer) ・ [影像標註平台](https://github.com/RickLee67/frc-train-review) ・ [偵察 App](https://github.com/RickLee67/frc-scouting-pass) ・ [偵察掃描與 OPR](https://github.com/RickLee67/frc-scout-scanner) ・ [報帳系統](https://github.com/RickLee67/frc-expense-money) ・ [台灣手語影音辭典](https://github.com/RickLee67/tsl-sign-dictionary) ・ [園遊會點餐系統](https://github.com/RickLee67/ordering-system) ・ [練習場自動計分裝置](https://github.com/RickLee67/frc-practice-scorer)
 
 ---
 
